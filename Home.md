@@ -44,7 +44,7 @@ Perform engineering and non-engineering research to guide future product develop
   
 Some examples of engineering research:
  
-- OCR research done by Pragya and Nripesh
+- OCR research
 - Progressive web apps for better experience for people with low connectivity
 
 ## Non-engineering Research 
