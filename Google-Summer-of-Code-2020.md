@@ -16,4 +16,4 @@ Skills required: Java, NLP
 We want to integrate Wiki.js in Sangraha to allow crowdsourcing of the content. Wiki.js will allow users to add new content and admins to moderate them. It will also provide user management features.
 Mentor: Prasanna Suman
 
-Skills: Javascript
+Skills required: Javascript
